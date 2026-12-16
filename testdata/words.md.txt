@@ -1,0 +1,6 @@
+fixtures/words.md:1:3:STEDictionary.PartOfSpeech:'Test' is used as a verb. The dictionary approves it as a noun only.
+fixtures/words.md:3:1:STEDictionary.Approved:'Utilize' is not an approved word. The dictionary gives: use.
+fixtures/words.md:3:21:STEDictionary.Approved:'detach' is not an approved word.
+fixtures/words.md:3:50:STEDictionary.Approved:'halts' is not an approved word.
+fixtures/words.md:5:4:STEDictionary.PartOfSpeech:'Oil' is used as a verb. The dictionary approves it as a noun only.
+fixtures/words.md:7:4:STE.Contractions:Use 'do not' instead of 'Don't'.

@@ -1,0 +1,8 @@
+{
+  "feed": "https://github.com/vale-cli/STE/releases.atom",
+  "vale_version": ">=3.32.0",
+  "license_files": [
+    "LICENSE",
+    "NOTICE"
+  ]
+}

@@ -1,0 +1,26 @@
+fixtures/page.md:3:1:STE.SentenceLength:This sentence has 39 words. Descriptive text has a limit of 25.
+fixtures/page.md:3:69:STE.Tenses:'has been' is a perfect tense. Use the simple present, past or future.
+fixtures/page.md:3:73:STE.Passive:'been designed' is passive. Say who or what does the action.
+fixtures/page.md:5:17:STE.Passive:'be replaced' is passive. Say who or what does the action.
+fixtures/page.md:5:38:STE.Semicolons:Do not use a semicolon. Write two sentences.
+fixtures/page.md:5:44:STE.AmericanSpelling:Use the American spelling 'color' instead of 'colour'.
+fixtures/page.md:5:100:STE.Tenses:'is monitoring' is a progressive tense. Use the simple present, past or future.
+fixtures/page.md:5:175:STE.IngForms:'removing' is an -ing form of a verb. Write a full clause or a command.
+fixtures/page.md:5:196:STE.PhrasalVerbs:'find out' is a phrasal verb. Use one verb, such as 'find'.
+fixtures/page.md:7:14:STE.Safety:Start a warning with a command or a condition, not with 'The'.
+fixtures/page.md:9:1:STE.Safety:This caution gives a risk to people. Make it a warning.
+fixtures/page.md:11:3:STE.Safety:This warning gives a command and no reason. Say what the risk is.
+fixtures/page.md:14:30:STE.Notes:A note gives information only. Move the instruction 'Hold ...' to a step.
+fixtures/page.md:18:10:STE.Articles:'valve' has no article. Add 'the', 'a' or 'this'.
+fixtures/page.md:19:4:STE.Imperative:Write the step as a command: 'You must remove' becomes 'Remove'.
+fixtures/page.md:20:13:STE.StepPassive:'is removed' is passive. Write the step as a command.
+fixtures/page.md:21:18:STE.ConditionFirst:Put the condition first: start the sentence with 'If ...'.
+fixtures/page.md:22:4:STE.ActionNouns:Use the verb 'install' instead of 'Carry out the installation of'.
+fixtures/page.md:22:4:STE.PhrasalVerbs:'Carry out' is a phrasal verb. Use one verb, such as 'do'.
+fixtures/page.md:22:4:STE.StepLength:This sentence has 27 words. A step has a limit of 20.
+fixtures/page.md:22:55:STE.OneInstruction:This sentence gives two instructions ('Carry' and 'make'). Give each its own sentence.
+fixtures/page.md:22:74:STE.Contractions:Use 'do not' instead of 'don't'.
+fixtures/page.md:22:96:STE.ConditionFirst:Put the condition first: start the sentence with 'When ...'.
+fixtures/page.md:24:13:STE.Modals:'should' is not an approved helping verb. Use 'can', 'must' or 'will', or say what is true.
+fixtures/page.md:24:32:STE.Repetition:'the' is repeated.
+fixtures/page.md:26:1:STE.ParagraphLength:This paragraph has 7.00 sentences. The limit is six.

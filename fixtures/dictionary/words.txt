@@ -1,0 +1,43 @@
+# A sample word list for the tests of this package. It is not the
+# dictionary of any specification: the words are the ones the fixtures use.
+#
+# word <tab or spaces> parts of speech, or "-" and what to use instead
+a	art
+after	prep,conj
+and	conj
+at	prep
+before	prep,conj
+can	v
+clean	adj,v
+close	v
+closed	adj
+cover	n
+do	v
+if	conj
+is	v
+of	prep
+oil	n
+on	prep
+pump	n
+put	v
+remove	v
+set	v
+switch	n
+system	n
+test	n
+the	art
+then	adv
+to	prep
+tool	n
+use	v
+valve	n
+utilize	-	use
+cable	n
+connect	v
+connects	v
+disconnect	v
+engine	n
+not	adv
+start	v
+stop	v
+stops	v

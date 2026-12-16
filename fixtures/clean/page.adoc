@@ -1,0 +1,17 @@
+= Replace the fuel filter
+
+Replace the filter each year. The color of the element shows its condition.
+
+NOTE: The bowl is heavy.
+
+WARNING: Do not smoke near the tank. The fuel is flammable.
+
+[WARNING]
+====
+Do not touch the fuel. It can cause injury to your skin.
+====
+
+. Close the valve.
+. Remove the cover.
+. Disconnect the fuel line.
+. If the pressure is more than 20 psi, stop the pump.

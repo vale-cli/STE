@@ -1,0 +1,9 @@
+fixtures/page.adoc:3:17:STE.Passive:'be replaced' is passive. Say who or what does the action.
+fixtures/page.adoc:3:38:STE.Semicolons:Do not use a semicolon. Write two sentences.
+fixtures/page.adoc:3:44:STE.AmericanSpelling:Use the American spelling 'color' instead of 'colour'.
+fixtures/page.adoc:5:26:STE.NoteBlocks:A note gives information only. Move the instruction 'Hold ...' to a step.
+fixtures/page.adoc:7:10:STE.WarningBlocks:Start a warning with a command or a condition, not with 'The'.
+fixtures/page.adoc:11:1:STE.CautionBlocks:This caution gives a risk to people. Make it a warning.
+fixtures/page.adoc:14:9:STE.Articles:'valve' has no article. Add 'the', 'a' or 'this'.
+fixtures/page.adoc:15:3:STE.Imperative:Write the step as a command: 'You must remove' becomes 'Remove'.
+fixtures/page.adoc:16:17:STE.ConditionFirst:Put the condition first: start the sentence with 'If ...'.
